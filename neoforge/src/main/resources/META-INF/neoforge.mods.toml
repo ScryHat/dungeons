@@ -1,0 +1,19 @@
+modLoader="javafml"
+loaderVersion="[1,)"
+license="All Rights Reserved"
+
+[[mods]]
+modId="scryhat_dungeons"
+version="${version}"
+displayName="ScryHat Dungeons"
+description="Minecraft mod for dungeons."
+
+[[dependencies.scryhat_dungeons]]
+modId="neoforge"
+type="required"
+versionRange="[26.2.0.95,26.3)"
+
+[[dependencies.scryhat_dungeons]]
+modId="minecraft"
+type="required"
+versionRange="[26.2]"
